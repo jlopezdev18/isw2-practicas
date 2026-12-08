@@ -2,10 +2,11 @@
 
 ## Run verde en Actions
 
-<!-- Reemplazar con la captura del run verde -->
 ![Run verde del workflow CI](run-verde.png)
 
-Run: <!-- pegar aquí el link del run, p. ej. https://github.com/jlopezdev18/isw2-practicas/actions/runs/... -->
+- CI #1: push del commit `d23ec32` a `feature/practica-8` (verde, 12 s).
+- CI #2: [pull request #4](https://github.com/jlopezdev18/isw2-practicas/pull/4) hacia `main` (verde, 15 s).
+- Historial de runs: https://github.com/jlopezdev18/isw2-practicas/actions
 
 ## URL viva
 
