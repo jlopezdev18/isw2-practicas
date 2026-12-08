@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  tests:
+    name: tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Tests práctica 4 (fiados)
+        working-directory: practica-4
+        run: node fiados.test.js
+
+      - name: Tests práctica 5 (enfermo)
+        working-directory: practica-5
+        run: node enfermo.test.js
+
+      - name: Tests práctica 5 (sano)
+        working-directory: practica-5
+        run: node sano.test.js
+
+      - name: Tests práctica 5 (caracterización contra sano)
+        working-directory: practica-5
+        run: node enfermo.test.js ./sano
