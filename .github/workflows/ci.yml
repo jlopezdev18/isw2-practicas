@@ -34,3 +34,7 @@ jobs:
       - name: Tests práctica 5 (caracterización contra sano)
         working-directory: practica-5
         run: node enfermo.test.js ./sano
+
+      - name: Tests práctica 9 (abonos parciales)
+        working-directory: practica-9
+        run: node fiados.test.js
